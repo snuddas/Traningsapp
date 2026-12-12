@@ -4,8 +4,8 @@ function logErr129(where,e){try{var m=(e&&(e.message||e.reason&&e.reason.message
 window.addEventListener('error',function(ev){logErr129('fönster'+(ev.lineno?' rad '+ev.lineno:''),ev.error||ev.message)});
 window.addEventListener('unhandledrejection',function(ev){logErr129('promise',ev.reason)});
 const KEY='traningslogg_v1';
-const APP_VERSION='1.68.0';
-const APP_BUILD='2026.11.21.dela168';
+const APP_VERSION='1.69.0';
+const APP_BUILD='2026.11.21.styrka169';
 const GARMIN_WORKER='https://traning-garmin.snuddas.workers.dev/api/v2/sync?history=7';
 let GARMIN_ACT=[],GARMIN_SPORT=[],GARMIN_REC=null,GARMIN_SYNC=null;
 function saveRecoveryHistory(){if(!GARMIN_REC)return;try{const key='traning.garmin.recovery.days',h=JSON.parse(localStorage.getItem(key)||'{}'),d=GARMIN_SYNC?.date||today();h[d]={savedAt:Date.now(),recovery:GARMIN_REC};const keys=Object.keys(h).sort();while(keys.length>90)delete h[keys.shift()];localStorage.setItem(key,JSON.stringify(h))}catch(e){}}

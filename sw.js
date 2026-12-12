@@ -1,11 +1,11 @@
-/* Halsa 1.68.0 service worker. Network-first; offline fallback from cache. */
-const V = '1.68.0';
-const CACHE = 'halsa-v1.68.0-delad';
+/* Halsa 1.69.0 service worker. Network-first; offline fallback from cache. */
+const V = '1.69.0';
+const CACHE = 'halsa-v1.69.0-styrka';
 const SHELL = ['./', './index.html', './css/app.css?v=' + V,
   './js/01-app.js?v=' + V, './js/02-app-tillagg.js?v=' + V, './js/03-styrka-copilot.js?v=' + V,
   './js/04-bibliotek.js?v=' + V, './js/05-datumval.js?v=' + V, './js/06-flode.js?v=' + V,
   './js/07-copilot-rapport.js?v=' + V, './js/08-garmin.js?v=' + V, './js/09-puls-farskhet.js?v=' + V,
-  './js/10-rutor-angra.js?v=' + V, './js/11-meny-kalender.js?v=' + V];
+  './js/10-rutor-angra.js?v=' + V, './js/11-meny-kalender.js?v=' + V, './js/12-styrka-analys.js?v=' + V];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)));
   self.skipWaiting();

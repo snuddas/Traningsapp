@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./css/app.css?v=1.68.0">
+<link rel="stylesheet" href="./css/app.css?v=1.69.0">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -343,19 +343,20 @@
 <div class="aiPrivacy">🔒 Appen räknar fram analysen. Copilot får bara texten du själv klistrar in.</div></div></div>
 <div class="modal" id="cpExtra162" onclick="if(event.target===this)cp162.close()"><div class="sheet" style="max-height:90vh;overflow:auto"><div class="shd"><span class="hd">📋 Copilot · Fördjupade rapporter</span><button class="ib" onclick="cp162.close()">×</button></div><p class="small">Beräknas lokalt. Inga uppgifter skickas automatiskt. Välj rapport och kopiera själv till Copilot.</p><label class="fl">Rapporttyp<select id="cpType162" onchange="cp162.render()"><option value="muscle">💪 Muskelgrupper och styrka</option><option value="weight">⚖️ Vikt och kost</option><option value="ping">🏓 Pingis och belastning</option></select></label><label class="fl">Period<select id="cpDays162" onchange="cp162.render()"><option value="7">7 dagar</option><option value="30" selected>30 dagar</option><option value="90">90 dagar</option></select></label><div class="card" style="margin:12px 0"><b>Datakontroll</b><div id="cpCheck162" class="small" style="margin-top:7px"></div></div><label class="fl">Förhandsgranska<textarea id="cpText162" rows="11" readonly style="width:100%;white-space:pre-wrap"></textarea></label><button type="button" class="btn gr" onclick="cp162.copy()">📋 Kopiera till Copilot</button><p class="small">Copilot får bara den text du väljer att klistra in. Saknade mätvärden ska inte uppskattas.</p></div></div><div class="toast" id="toast"><span id="toastTxt"></span><button id="toastBtn" onclick="doUndo()" style="display:none">ÅNGRA</button></div>
 
-<script src="./js/01-app.js?v=1.68.0"></script>
-<script src="./js/02-app-tillagg.js?v=1.68.0"></script><script src="./js/03-styrka-copilot.js?v=1.68.0"></script>
-<script src="./js/04-bibliotek.js?v=1.68.0"></script>
+<script src="./js/01-app.js?v=1.69.0"></script>
+<script src="./js/02-app-tillagg.js?v=1.69.0"></script><script src="./js/03-styrka-copilot.js?v=1.69.0"></script>
+<script src="./js/04-bibliotek.js?v=1.69.0"></script>
 
-<script src="./js/05-datumval.js?v=1.68.0"></script>
+<script src="./js/05-datumval.js?v=1.69.0"></script>
 
-<script src="./js/06-flode.js?v=1.68.0"></script>
-<script src="./js/07-copilot-rapport.js?v=1.68.0"></script><script src="./js/08-garmin.js?v=1.68.0"></script>
+<script src="./js/06-flode.js?v=1.69.0"></script>
+<script src="./js/07-copilot-rapport.js?v=1.69.0"></script><script src="./js/08-garmin.js?v=1.69.0"></script>
 <div id="err165" role="alert" aria-live="assertive"></div>
-<script src="./js/09-puls-farskhet.js?v=1.68.0"></script>
+<script src="./js/09-puls-farskhet.js?v=1.69.0"></script>
 <div id="ui166" role="dialog" aria-modal="true" aria-labelledby="ui166t"><div class="bg"></div><div class="sh"><div class="grab"></div><div id="ui166b"></div></div></div>
-<script src="./js/10-rutor-angra.js?v=1.68.0"></script>
+<script src="./js/10-rutor-angra.js?v=1.69.0"></script>
 
-<script src="./js/11-meny-kalender.js?v=1.68.0"></script>
+<script src="./js/11-meny-kalender.js?v=1.69.0"></script>
+<script src="./js/12-styrka-analys.js?v=1.69.0"></script>
 </body>
 </html>
