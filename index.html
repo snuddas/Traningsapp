@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#0a0c10">
+<meta name="description" content="Hälsa – träning, kost, vikt och återhämtning">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="192x192" href="./icon-192.png?v=124">
+<link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=124">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Hälsa</title>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Hälsa">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/app.css?v=1.68.0">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v8M5 3v4a2 2 0 0 0 4 0V3M7 11v10M17 3c-2 2-2 6 0 8v10"/></symbol>
+<symbol id="i-train" viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 9a5 5 0 0 1 8 0M12 9l1.5-2"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></symbol>
+<symbol id="i-pp" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/><circle cx="19" cy="6" r="1.5"/></symbol>
+<symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2M8 8v8M11 8v8M14 8v8M17 8v8"/></symbol>
+<symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></symbol>
+<symbol id="i-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+<symbol id="i-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+<symbol id="i-chef" viewBox="0 0 24 24"><path d="M6 14a4 4 0 1 1 2-7.5 4 4 0 0 1 8 0A4 4 0 1 1 18 14v6H6z"/><path d="M6 17h12"/></symbol>
+<symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21z"/><path d="M7 13l2 2M10 10l2 2M13 7l2 2"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+</defs></svg>
+
+<input type="radio" name="tab" class="tabr" id="t-hem" checked><input type="radio" name="tab" class="tabr" id="t-mat"><input type="radio" name="tab" class="tabr" id="t-tran"><input type="radio" name="tab" class="tabr" id="t-vikt"><input type="radio" name="tab" class="tabr" id="t-kal"><input type="radio" name="tab" class="tabr" id="t-ana">
+
+<div class="top"><div class="lg" style="overflow:hidden;background:none"><img src="./icon-192.png?v=124" alt="Hälsa" style="width:100%;height:100%;object-fit:cover;display:block"></div><h1 class="hd">Hälsa</h1>
+<button class="ic" id="micBtn135" type="button" onclick="openVoice135()" aria-label="Röstassistent" style="display:none" hidden><span class="core137 cSm" id="coreHdr137"></span></button>
+<button class="ic" onclick="toggleTheme()" aria-label="Byt tema"><svg class="i s"><use href="#i-moon"/></svg></button>
+<button class="ic" type="button" id="settingsBtn196" onclick="safeOpenSettings196(event);return false" aria-label="Inställningar"><svg class="i s"><use href="#i-gear"/></svg></button></div>
+
+<div class="wrap">
+<!-- HEM -->
+<section class="view" id="v-hem">
+<div class="greet" id="greet"></div>
+<div class="card brief135" id="brief135" style="display:none"></div>
+<div class="card ins136" id="ins136" style="display:none"></div>
+<div class="card hubGarmin garmin110"><div class="hubGarminHead"><span class="hubGarminDot" id="hubGarminDot"></span><div class="grow"><div class="hubGarminLogo">GARMIN</div><div class="small" id="hubGarminStatus">Inte synkad ännu</div><div class="tinySync" id="hubGarminTime"></div><div class="fresh165" id="hubFresh165"></div></div><button class="hubSync sync110" type="button" id="hubSyncBtn" onclick="syncGarmin()">↻ Synka</button></div></div>
+<div class="hero hero110" onclick="go('vikt')"><div class="l"><div class="s" id="hS">Vikt</div><div class="v hd" id="hVikt">–</div><span class="tr" id="hTr"></span></div><div class="goal110"><small>Mål</small><b id="hGoal110">–</b><small>Kvar</small><b id="hLeft110">–</b></div><svg id="hSpark" viewBox="0 0 120 56" preserveAspectRatio="none"></svg></div>
+<div class="grid grid110">
+<div class="rc wavecard wave-kcal" id="rcK" onclick="go('mat')"><span class="wavefill" id="wvK"></span><div class="ring" id="rgK"></div><div><div class="n">Kcal idag</div><div class="v" id="hK"></div><div class="u" id="hKu"></div></div></div>
+<div class="rc wavecard wave-prot" id="rcP" onclick="go('mat')"><span class="wavefill" id="wvP"></span><div class="ring" id="rgP"></div><div><div class="n">Protein</div><div class="v" id="hP"></div><div class="u" id="hPu"></div></div></div>
+<div class="rc wavecard wave-ping" id="rcPi" onclick="go('tran');setTr('ping')"><span class="wavefill" id="wvPi"></span><div class="ring" id="rgPi"></div><div><div class="n">Pingis</div><div class="v" id="hPi"></div><div class="u">denna vecka</div></div></div>
+<div class="rc wavecard wave-band" id="rcB" onclick="go('tran');setTr('band')"><span class="wavefill" id="wvB"></span><div class="ring" id="rgB"></div><div><div class="n">Styrka</div><div class="v" id="hB"></div><div class="u">denna vecka</div></div></div>
+</div>
+<div class="card rep128 repHome128" id="repHome128"></div>
+<div class="chip" id="hBer" style="display:none"></div>
+<div class="card healthCard health110" onclick="openHealth('overview')"><div class="ct"><span class="t">🍃 Hälsa idag</span><span class="lnk110">Detaljer ›</span></div><div class="healthHero"><div class="healthRing" id="healthRing"><b id="healthBB">–</b></div><div class="grow"><div class="small">Body Battery</div><b id="healthBBMeta">Synka Garmin för dagens data</b><div class="small" id="healthDate"></div></div></div><div class="healthQuick"><div><small>😴 Sömn</small><b id="hqSleep">–</b><small class="sub110" id="hqSleepSub110"></small></div><div><small>❤️ HRV</small><b id="hqHrv">–</b><small class="sub110" id="hqHrvSub110"></small></div><div><small>❤️ Vilopuls</small><b id="hqRhr">–</b><small class="sub110" id="hqRhrSub110"></small></div><div><small>🧠 Stress</small><b id="hqStress">–</b><small class="sub110" id="hqStressSub110"></small></div><div><small>👟 Steg</small><b id="hqSteps">–</b><small class="sub110" id="hqStepsSub110"></small></div><div><small>🫁 Andning</small><b id="hqResp">–</b><small class="sub110" id="hqRespSub110">SpO₂ –</small></div></div></div>
+<div class="card aiCard ai110" onclick="openRep139()"><div class="ct" style="margin:0"><span class="t aiTitle">✨ Rapport till Copilot</span><svg class="i s"><use href="#i-r"/></svg></div><div class="small">Vecka · pass · återhämtning · månad · egen fråga</div></div>
+<div class="card week110"><div class="ct"><span class="t">Veckan</span><button class="lnk" onclick="openMonth131()">Månad ›</button><button class="lnk" style="margin-left:12px" onclick="openRep()">Rapport ›</button></div>
+<div class="wk" id="hWk"></div><div class="stats" id="hSt"></div></div>
+</section>
+
+<!-- MAT -->
+<section class="view" id="v-mat">
+<div class="seg big" id="matSeg"><button data-s="idag" class="on" onclick="setMat('idag')">Idag</button><button data-s="fav" onclick="setMat('fav')">Favoriter</button><button data-s="rec" onclick="setMat('rec')">Recept</button></div>
+<div class="sub on" id="m-idag">
+<div class="card">
+<div class="dnav"><button class="ib" onclick="shiftDate('mDatum',-1)"><svg class="i s"><use href="#i-l"/></svg></button><select id="mDatum"></select><button class="ib" onclick="shiftDate('mDatum',1)"><svg class="i s"><use href="#i-r"/></svg></button></div>
+<div style="margin-top:8px"><div class="big hd" id="mKcal" style="color:var(--kcal);font-size:26px"></div><div class="small" id="mProt"></div><div class="small mac134" id="mMacro134"></div></div>
+<div class="bar"><div id="mBar" style="background:var(--kcal)"></div></div>
+<div class="seg meal" id="mSeg" style="margin-top:8px"></div>
+<div class="editbar" id="mEditBar" style="display:none;margin-top:8px"><span>Redigerar <b id="mEditTxt"></b></span><button class="lnk" onclick="cancelEdit('m')">Avbryt</button></div>
+<label class="fl"><span>Vad – söker i favoriter, recept och livsmedelsdatabaser</span><input id="mVad" placeholder="Sök mat, t.ex. kyckling eller havregryn" autocomplete="off" oninput="sugg()" onfocus="sugg()" onblur="sugBlur()"></label>
+<div class="sug" id="mSug"></div>
+<label class="fl"><span>Mängd / portion</span><input id="mAmt" placeholder="t.ex. 110 g, 2 st eller 1 portion" autocomplete="off"></label>
+<div class="fg"><label class="fl"><span>Kcal</span><input type="number" inputmode="numeric" id="mK" placeholder="t.ex. 250"></label>
+<label class="fl"><span>Protein (g)</span><input type="number" inputmode="numeric" id="mP" placeholder="valfritt"></label></div>
+<button class="btn" id="mAddBtn" onclick="laggMat()">Lägg till</button>
+<div class="row" style="margin-top:10px"><button class="btn sm gr" onclick="openScan()"><svg class="i s"><use href="#i-scan"/></svg> Skanna</button><button class="btn sm ghost" onclick="openAsk()"><svg class="i s"><use href="#i-cam"/></svg> Fråga Copilot</button></div>
+</div>
+<div id="mMeals"></div><div class="small amtHint132">Tryck på en rad för att ändra mängden.</div>
+<div class="card"><div class="ct"><span class="t">Senast ätit</span></div><div class="small" id="recHint"></div><div class="chips" id="recent"></div></div>
+<div class="card"><div class="ct"><span class="t">Kopiera en hel dag</span></div><div class="small">Lägger till allt från vald dag på dagen ovan.</div>
+<div class="row" style="align-items:center"><select id="kopFran"></select><button class="btn sm gr" style="flex:0 0 auto;width:auto;padding:12px 16px" onclick="kopieraDag()">Kopiera</button></div></div>
+</div>
+<div class="sub" id="m-fav">
+<div class="card"><input id="favSok" placeholder="Sök bland favoriter" oninput="renderFavs(true)">
+<div class="small" id="favHint" style="margin-top:4px"></div>
+<details class="dd" id="ddM" open><summary><span>Hela måltider</span><span class="cnt" id="cntM">0</span></summary><div id="favMs"></div></details>
+<details class="dd" id="ddF" open><summary><span>Enskilda</span><span class="cnt" id="cntF">0</span></summary><div id="favs"></div></details>
+<details class="dd" id="ddP"><summary><span>Skannade produkter</span><span class="cnt" id="cntP2">0</span></summary><div id="prodList2"></div></details>
+<div class="small" style="margin-top:8px">Spara nya med ☆ vid en måltid eller rad under <b>Idag</b>. Listorna är i bokstavsordning.</div></div>
+</div>
+<div class="sub" id="m-rec">
+<div class="card"><div class="ct"><span class="t">Mina recept</span><button class="lnk" onclick="openRec()">＋ Nytt recept</button></div>
+<div class="small">Lägg ihop ingredienser till en rätt – appen räknar kcal och protein per portion.</div>
+<div id="recList" style="margin-top:6px"></div></div>
+</div>
+</section>
+
+<!-- TRÄNING -->
+<section class="view" id="v-tran">
+<div class="trainDash on" id="trainDash">
+<div class="card todayTrain"><div class="ct"><span class="t">📅 Dagens träning</span><span class="small" id="todayTrainDate"></span></div><div id="todayTrainBody"></div><div class="todayTrainRow" style="margin-top:10px"><button class="todayTrainBtn" onclick="openTrainingType('ping')">🏓 Pingis</button><button class="todayTrainBtn" onclick="openTrainingType('band')" >💪 Styrka</button></div></div>
+<div class="card"><div class="ct"><span class="t">📊 Denna vecka</span></div><div class="weekPair"><div class="weekMini" onclick="openTrainingType('ping')"><b>🏓 Pingis</b><div class="bigN" id="weekPingGoal">–</div><div class="bar"><div id="weekPingBar" style="background:var(--ping)"></div></div><div class="small" id="weekPingMeta"></div></div><div class="weekMini" onclick="openTrainingType('band')"><b >💪 Styrka</b><div class="bigN" id="weekBandGoal">–</div><div class="bar"><div id="weekBandBar" style="background:var(--band)"></div></div><div class="small" id="weekBandMeta"></div></div></div></div>
+<div class="card" onclick="go('kal')" style="cursor:pointer"><div class="ct" style="margin:0"><svg class="i s"><use href="#i-cal"/></svg><span class="t">Kalender & historik</span><svg class="i s"><use href="#i-r"/></svg></div></div>
+</div><div class="seg big" id="trSeg" style="display:none"><button data-s="ping" class="on" onclick="setTr('ping')">Pingis</button><button data-s="band" onclick="setTr('band')">Styrka</button></div>
+<div class="sub" id="tr-ping">
+<div class="card garminCard">
+  <div class="garminHead"><div class="garminLogo">GARMIN</div><div class="grow"><b>Garmin Sync</b><div class="garminStatus" id="gStatus">Inte synkad ännu</div></div><button class="btn sm gr" style="width:auto;margin:0;padding:10px 12px" onclick="syncGarmin()">Synka</button></div>
+  <div class="small" style="margin-top:8px">Hämtar pingis från Garmin Personal API. Samma Garmin-ID kan bara importeras en gång.</div>
+  <div class="garminList" id="gList"><div class="none">Tryck Synka för att hämta dina senaste pingispass.</div></div>
+  <button class="btn sm" id="gImportAll" style="display:none;background:var(--ping);color:#fff;margin-top:10px" onclick="importAllGarmin()">Importera alla nya</button>
+</div>
+<div class="card" id="pStatsCard">
+ <div class="ct"><span class="t">Pingisstatistik</span></div>
+ <div class="statTabs" id="pStatTabs"><button class="on" onclick="setPStat(4,this)">4 v</button><button onclick="setPStat(8,this)">8 v</button><button onclick="setPStat(12,this)">12 v</button><button onclick="setPStat(0,this)">Alla</button></div>
+ <div class="statGrid compact" id="pStatGrid"></div>
+ <div class="statTypeTabs" id="pTypeTabs"><button class="on" data-t="time" onclick="setPChart('time',this)">Tid</button><button data-t="hr" onclick="setPChart('hr',this)">Puls</button><button data-t="te" onclick="setPChart('te',this)">Effekt</button><button data-t="kcal" onclick="setPChart('kcal',this)">Kcal</button><button data-t="steps" onclick="setPChart('steps',this)">Steg</button></div>
+ <div class="singleChart" id="pChartSwipe"><div class="chartTitle" id="pChartTitle">Träningstid per vecka</div><svg id="pMainChart" viewBox="0 0 320 190"></svg><div class="chartLegend" id="pChartLegend"></div><div class="chartKeys" id="pChartKeys"></div></div>
+ <details class="dd recFold" id="pRecordFold"><summary><span>🏆 Rekord (alla pass)</span></summary><div class="recTable" id="pRecords"></div></details>
+</div>
+<div class="card">
+<div class="editbar" id="pEditBar" style="display:none"><span>Redigerar <b id="pEditTxt"></b></span><button class="lnk" onclick="cancelEdit('p')">Avbryt</button></div>
+<div class="fg"><label class="fl"><span>Datum</span><select id="pDatum"></select></label>
+<label class="fl"><span>Tid (min)</span><input type="number" inputmode="numeric" id="pMin" placeholder="t.ex. 90"></label>
+<label class="fl"><span>Medelpuls</span><input type="number" inputmode="numeric" id="pPuls" placeholder="valfritt"></label>
+<label class="fl"><span>Belastning</span><input type="number" inputmode="numeric" id="pBel" placeholder="valfritt"></label></div>
+<button class="btn" id="pSave" onclick="sparaPing()" style="background:var(--ping);color:#fff">Spara pingispass</button></div>
+<div class="card"><div class="ct"><span class="t">Senaste passen</span></div><div id="pList"></div><button class="lnk" id="pAllBtn" onclick="pAll=!pAll;renderPing()"></button></div>
+<div class="card"><div class="ct"><span class="t">Jämfört med förra passet</span></div><div class="small" id="pJmf"></div>
+<div class="ct" style="margin-top:12px"><span class="t">Rekord</span></div><div class="small" id="pRek"></div></div>
+<div class="card"><div class="ct"><span class="t">Medelpuls</span></div><div class="bars" id="pPulsG"></div>
+<div class="ct" style="margin-top:6px"><span class="t">Belastning</span></div><div class="bars" id="pBelG"></div></div>
+</div>
+<div class="sub" id="tr-band">
+<div class="seg" style="margin-top:4px"><button id="tA" class="on" onclick="setPass('A')">Pass A</button><button id="tB" onclick="setPass('B')">Pass B</button></div>
+<div class="note" id="passBNote" style="display:none">Övningarna i <b>Pass B</b> är förslag. Byt till dina egna.
+<div class="row" style="margin-top:8px"><button class="btn sm" onclick="openOvn()">Ändra nu</button><button class="btn sm out" onclick="D.passBok=true;save();renderBand()">De stämmer</button></div></div>
+<div class="card">
+<div class="editbar" id="bEditBar" style="display:none"><span>Redigerar <b id="bEditTxt"></b></span><button class="lnk" onclick="cancelEdit('b')">Avbryt</button></div>
+<label class="fl"><span>Datum</span><select id="bDatum"></select></label>
+<div id="bEx"></div>
+<button class="btn" id="bSave" onclick="sparaBand()" style="background:var(--band);color:#fff">Spara pass</button></div>
+<div class="card"><div class="ct"><span class="t">Tidigare pass</span></div><div id="bHist"></div><button class="lnk" id="bAllBtn" onclick="bAll=!bAll;renderBandHist()"></button></div>
+<div class="card"><div class="ct"><span class="t">Utveckling</span></div><select id="bUtvSel" onchange="renderUtv()"></select><svg id="bUtv" width="100%" height="140" viewBox="0 0 300 140"></svg><div class="small">Totalt antal reps per pass</div></div>
+<div class="card"><details class="plain" id="edOvn"><summary>Redigera övningar</summary>
+<p class="small">En övning per rad: <b>Namn;antal set;motstånd</b> (inget/mjukt/medel/hårt)</p>
+<label class="fl"><span>Pass A</span><textarea id="edA" rows="5"></textarea></label><label class="fl"><span>Pass B</span><textarea id="edB" rows="5"></textarea></label>
+<button class="btn gr" onclick="sparaOvn()">Spara övningar</button></details></div>
+</div>
+<div class="sub" id="tr-sport">
+<div class="subHeader on"><button class="ib" onclick="trainingDashboard()"><svg class="i s"><use href="#i-l"/></svg></button><h2 class="hd">Sport</h2></div>
+<div class="small sportSub125">Promenad · Löpning · Cykling · Padel</div>
+<div class="card sportWeek125" id="sportWeek125"></div>
+<div class="sportChips125" id="sportChips125"></div>
+<div id="sportList125"></div>
+<div class="card" id="sportFormCard125"><details class="plain" id="sportForm125"><summary>＋ Registrera sportpass manuellt</summary>
+<div class="editbar" id="spEditBar" style="display:none"><span>Redigerar <b id="spEditTxt"></b></span><button class="lnk" onclick="cancelSport125()">Avbryt</button></div>
+<div class="fg"><label class="fl"><span>Typ</span><select id="spTyp"><option value="walking">Promenad</option><option value="walking_t">Promenad · gåband</option><option value="running">Löpning</option><option value="running_t">Löpning · löpband</option><option value="cycling">Cykling</option><option value="padel">Padel</option></select></label>
+<label class="fl"><span>Datum</span><input type="date" id="spDatum"></label>
+<label class="fl"><span>Tid (min)</span><input type="number" inputmode="numeric" id="spMin" placeholder="t.ex. 45"></label>
+<label class="fl"><span>Distans (km)</span><input type="number" inputmode="decimal" step="0.01" id="spKm" placeholder="valfritt"></label>
+<label class="fl"><span>Medelpuls</span><input type="number" inputmode="numeric" id="spPuls" placeholder="valfritt"></label>
+<label class="fl"><span>Kcal</span><input type="number" inputmode="numeric" id="spKcal" placeholder="valfritt"></label></div>
+<button class="btn" id="spSave" onclick="saveSport125()" style="background:var(--sport);color:#fff">Spara sportpass</button></details></div>
+<div class="card garminCard sportSync125"><div class="garminHead"><div class="garminLogo">GARMIN</div><div class="grow"><b>Garmin Sync</b><div class="garminStatus" id="sportSyncStatus125">Sportpass importeras automatiskt vid synk</div></div><button class="btn sm gr" style="width:auto;margin:0;padding:10px 12px" onclick="syncGarmin()">Synka</button></div><div class="small" style="margin-top:8px">Pass kortare än 5 minuter hoppas över. Ett Garmin-pass importeras bara en gång.</div></div>
+</div>
+</section>
+
+<!-- VIKT -->
+<section class="view" id="v-vikt">
+<div class="card">
+<div class="big hd" id="vNu" style="color:var(--acc)">–</div><div class="small" id="vInfo"></div>
+<div class="prog legacyWeightProg" id="vProg"></div>
+<div class="weightGraphHead"><b>Viktutveckling</b><span class="weightChangeBadge" id="vChangeBadge">–</span></div>
+<div class="weightRange" id="vRange"><button class="on" data-r="28" onclick="setWeightRange1121(28,this)">4 v</button><button data-r="90" onclick="setWeightRange1121(90,this)">3 mån</button><button data-r="180" onclick="setWeightRange1121(180,this)">6 mån</button><button data-r="all" onclick="setWeightRange1121('all',this)">Alla</button></div>
+<div class="weightChartWrap"><svg id="vGraf" width="100%" height="220" viewBox="0 0 320 220"></svg></div>
+<div class="weightLegend"><span><i class="dot"></i>Vägningar</span><span><i class="line"></i>7-dagarssnitt</span></div>
+<div class="weightGraphTip" id="vGraphTip">Tryck på en punkt för datum och vikt</div>
+<div class="weightStats1121"><div><small>Period</small><b id="vPeriodChange">–</b></div><div><small>7-dagarssnitt</small><b id="vAvg7">–</b></div><div><small>Till mål</small><b id="vToGoal">–</b></div></div>
+<div class="weightGoal1121"><div><span><small>Mål</small><b id="vGoalVal">–</b></span><span class="right"><small id="vGoalLeft">–</small><b id="vGoalPct">–</b></span></div><div class="weightGoalBar"><i id="vGoalFill"></i></div></div>
+<button class="lnk enLink140" id="enLink140" type="button" onclick="go('ana');setAnaTab138('energi')" style="display:none"></button>
+<div class="small" style="text-align:center;margin-top:8px">Startvikt och mål ändrar du under <button class="lnk" onclick="openSet('mal')">⚙️ Inställningar</button></div>
+</div>
+<div class="card wk131" id="wkCard131"><div class="ct"><span class="t">Vikt och kalorier</span></div>
+<div class="spPer125" id="wkRange131"></div>
+<div class="small" id="wkSpan131" style="text-align:center"></div>
+<svg id="wkChart131" width="100%" viewBox="0 0 320 200"></svg>
+<div class="wkLeg131"><span><i class="l"></i>Vikt · 7-dagarssnitt (kg, vänster)</span><span><i class="b"></i>Kcal (höger)</span></div>
+<div class="small wkNote131">Dagar utan loggad mat visas som streck och räknas inte som 0 kcal.</div>
+<div id="wkTable131"></div>
+<div class="small wkNote131">Visar trender, inte orsak och verkan.</div>
+<button class="btn ghost" type="button" onclick="copyWk131()">📋 Kopiera för Copilot</button></div>
+<div class="card">
+<div class="editbar" id="vEditBar" style="display:none"><span>Redigerar <b id="vEditTxt"></b></span><button class="lnk" onclick="cancelEdit('v')">Avbryt</button></div>
+<label class="fl"><span>Datum</span><div class="dnav"><button class="ib" onclick="shiftDate('vDatum',-1)"><svg class="i s"><use href="#i-l"/></svg></button><select id="vDatum"></select><button class="ib" onclick="shiftDate('vDatum',1)"><svg class="i s"><use href="#i-r"/></svg></button></div></label>
+<label class="fl"><span>Vikt (kg)</span><div class="stp"><button onclick="stepKg(-.1)">−</button><input type="number" inputmode="decimal" step="0.1" id="vKg" placeholder="kg"><button onclick="stepKg(.1)">+</button></div></label>
+<button class="btn gr" id="vSave" onclick="sparaVikt()">Spara vikt</button>
+<details class="dd" id="ddV"><summary><span>Inlagda vikter</span><span class="cnt" id="cntV">0</span></summary><div id="vList"></div></details>
+</div>
+<div class="card"><div class="ct"><svg class="i s"><use href="#i-ruler"/></svg><span class="t">Mått</span></div>
+<div class="small">Mät på samma sätt varje gång, t.ex. på morgonen. Midjan i höjd med naveln.</div>
+<div class="mgrid" id="mtNu"></div><div class="small" id="mtInfo" style="text-align:center"></div>
+<div class="seg" style="margin:10px 0 2px" id="mtSeg"></div>
+<svg id="mtGraf" width="100%" height="170" viewBox="0 0 320 170"></svg>
+<div class="editbar" id="mtEditBar" style="display:none"><span>Redigerar <b id="mtEditTxt"></b></span><button class="lnk" onclick="cancelEdit('mt')">Avbryt</button></div>
+<label class="fl"><span>Datum för ny mätning</span><select id="mtDatum"></select></label>
+<div class="fg3" id="mtInputs"></div>
+<button class="btn gr" id="mtSave" onclick="sparaMatt()">Spara mått</button>
+<div id="mtList" style="margin-top:6px"></div></div>
+</section>
+
+<!-- ANALYS -->
+<section class="view" id="v-ana">
+<div class="seg big" id="anaTabs138"><button data-t="idag" class="on" onclick="setAnaTab138('idag')">Idag</button><button data-t="tran" onclick="setAnaTab138('tran')">Träning</button><button data-t="energi" onclick="setAnaTab138('energi')">Energi</button><button data-t="dygn" onclick="setAnaTab138('dygn')">Dygn</button><button data-t="samb" onclick="setAnaTab138('samb')">Samband</button></div>
+<div id="anaStatus138"></div>
+<div id="anaBody138"></div>
+</section>
+<!-- KALENDER -->
+<section class="view" id="v-kal">
+<div class="card"><div class="calnav"><button class="ib" onclick="calMove(-1)"><svg class="i s"><use href="#i-l"/></svg></button><span class="hd" id="calTitle"></span><button class="ib" onclick="calMove(1)"><svg class="i s"><use href="#i-r"/></svg></button></div>
+<div class="small" id="calSum" style="margin-bottom:4px;text-align:center"></div><div style="text-align:center;margin-bottom:8px"><button class="lnk" onclick="openMonth131(calM.getFullYear(),calM.getMonth())">📊 Månadsstatistik ›</button></div><div class="cal" id="cal"></div>
+<div class="legend" style="margin-top:8px"><span><i style="background:var(--ping);width:7px;height:7px;border-radius:50%"></i>pingis</span><span><i style="background:var(--band);width:7px;height:7px;border-radius:50%"></i>styrka</span><span><i style="background:var(--sport);width:7px;height:7px;border-radius:50%"></i>sport</span><span><i style="background:var(--kcal);width:7px;height:7px;border-radius:50%"></i>vikt</span></div></div>
+<div class="card" id="calDayCard1231"><div class="ct"><span class="t hd" id="calDay"></span></div><div class="small" id="calInfo" style="font-size:15px;color:var(--txt)"></div>
+<div class="dayact" id="dayAct"></div><div class="small" style="margin-top:6px" id="dayActHint"></div>
+</div>
+</section>
+</div>
+
+<nav><label for="t-hem" id="n-hem"><span class="pill"><svg class="i"><use href="#i-home"/></svg></span>Hem</label>
+<label for="t-mat" id="n-mat"><span class="pill"><svg class="i"><use href="#i-food"/></svg></span>Mat</label>
+<label for="t-tran" id="n-tran"><span class="pill"><svg class="i"><use href="#i-train"/></svg></span>Träning</label>
+<label for="t-vikt" id="n-vikt"><span class="pill"><svg class="i"><use href="#i-scale"/></svg></span>Vikt</label>
+<label for="t-ana" id="n-ana"><span class="pill"><svg class="i"><use href="#i-chart"/></svg></span>Analys</label>
+<label for="t-kal" id="n-kal"><span class="pill"><svg class="i"><use href="#i-cal"/></svg></span>Kalender</label></nav>
+
+<div class="modal setmodal" id="setM" onclick="if(event.target==this)closeSet()"><div class="sheet settings1130" id="setSheet"><div class="sethead"><div class="settingsTitle1130"><svg class="i"><use href="#i-gear"/></svg><span class="hd">Inställningar</span></div><button class="setclose" type="button" onclick="closeSet()" aria-label="Stäng"><span>×</span></button></div><div class="settingsCard1130"><div class="settingsSectionHead"><b>MINA MÅL</b><small>Dina personliga kost- och viktmål</small></div><label class="settingRow1130 kcal"><span class="settingIcon1130">🔥</span><span class="settingName1130">Kalorier</span><span class="settingValue1130"><input id="sKcal" type="number" inputmode="decimal"><em>kcal/dag</em></span></label><label class="settingRow1130 protein"><span class="settingIcon1130">🥩</span><span class="settingName1130">Protein</span><span class="settingValue1130"><input id="sProt" type="number" inputmode="decimal"><em>g/dag</em></span></label><label class="settingRow1130 weight"><span class="settingIcon1130">⚖️</span><span class="settingName1130">Målvikt</span><span class="settingValue1130"><input id="sMal" type="number" inputmode="decimal"><em>kg</em></span></label><label class="settingRow1130 weight"><span class="settingIcon1130">◉</span><span class="settingName1130">Startvikt</span><span class="settingValue1130"><input id="sStart" type="number" inputmode="decimal"><em>kg</em></span></label></div><button class="btn gr saveSettings1130" type="button" onclick="sparaInst()">Spara mål</button><div class="settingsCard1130"><div class="settingsSectionHead"><b>UTSEENDE</b></div><div class="seg theme1130" id="themeSeg"><button data-t="light" onclick="setTheme('light')">Ljust</button><button data-t="dark" onclick="setTheme('dark')">Mörkt</button><button data-t="auto" onclick="setTheme('auto')">Auto</button><button data-t="asst" onclick="setTheme('asst')">Assistent</button></div></div><div class="settingsCard1130"><div class="settingsSectionHead"><b>SÄKERHETSKOPIA</b><small>All data ligger bara på den här enheten</small></div><div class="bstat bstat1130" id="bStat"></div><div class="settingsHint1130" id="bCount"></div><div class="backupButtons1130"><button class="btn gr" type="button" onclick="backupFil()">Exportera</button><label class="btn out" style="margin:0">Importera<input type="file" accept=".json,application/json" style="display:none" onchange="lasFil(this)"></label></div><button class="btn ghost full1130" type="button" onclick="backupDela()">Dela backup</button><div class="small" id="bMsg"></div><div class="settingsHint1130" id="pStat"></div><details class="plain backupMore1130"><summary>Backup som text</summary><textarea id="bTxt" rows="4" placeholder="Klistra in backup här för att läsa in"></textarea><div class="row"><button class="btn sm ghost" type="button" onclick="backupText()">Kopiera som text</button><button class="btn sm out" type="button" onclick="restore()">Läs in text</button></div></details></div><div class="settingsCard1130"><div class="settingsSectionHead"><b>ASSISTENT</b><small>Allt är avstängt tills du slår på det</small></div>
+<label class="asstRow135"><span>◉ Röstknapp i sidhuvudet</span><input type="checkbox" id="asMic135" onchange="setAsst135('mic',this.checked)"></label>
+<label class="asstRow135"><span>🔊 Läs upp svar</span><input type="checkbox" id="asTts135" onchange="setAsst135('tts',this.checked)"></label>
+<label class="asstRow135"><span>☀️ Morgonbriefing på Hem</span><input type="checkbox" id="asBrief135" onchange="setAsst135('brief',this.checked)"></label>
+<label class="asstRow135"><span>💡 Iakttagelser på Hem</span><input type="checkbox" id="asIns136" onchange="setAsst135('ins',this.checked)"></label>
+<button class="btn ghost full1130" type="button" onclick="setTheme('asst');toast('Assistenttema på')">🎨 Använd assistenttema</button>
+<button class="btn ghost full1130" type="button" onclick="testVoice135()">🔊 Testa rösten</button>
+<div class="settingsHint1130" id="asInfo135">Tal tolkas av Chrome (Google) och kräver internet. Appen lyssnar bara när du trycker på röstknappen. Inget sparas utan att du bekräftar.</div></div>
+<div class="settingsCard1130"><div class="settingsSectionHead"><b>GARMIN-DATABAS</b><small>Nyckeln (HALSA_KEY) för Analys och låst synk</small></div>
+<div class="row" style="padding:0 4px"><input id="anaKey138" type="password" autocomplete="off" placeholder="Klistra in nyckeln"><button class="btn sm gr" type="button" style="flex:0 0 auto;width:auto;padding:12px 14px" onclick="anaSaveKey138()">Spara</button></div>
+<div class="settingsHint1130" id="anaKeyInfo138"></div>
+<button class="btn ghost full1130" type="button" onclick="anaTestKey138()">Testa anslutningen</button>
+<div class="settingsHint1130" id="anaKeyTest138">Nyckeln sparas bara på den här telefonen och följer inte med i backupfilen.</div></div>
+<div class="settingsCard1130"><div class="settingsSectionHead"><b>AUTOMATISK BACKUP</b></div><div class="settingsHint1130">Appen sparar en kopia av all data varje dag och behåller de senaste 7 dagarna här på telefonen. Exportera ändå en backupfil ibland – den skyddar om telefonen byts eller Chrome rensas.</div><div id="abList129"></div></div>
+<div class="settingsCard1130"><div class="settingsSectionHead"><b>FELRAPPORT</b></div><div id="err129"></div><div class="backupButtons1130"><button class="btn gr" type="button" onclick="copyErr129()">Kopiera felrapport</button><button class="btn out" type="button" onclick="clearErr129()">Rensa</button></div><div class="settingsHint1130">Kopiera och klistra in till Copilot om något strular.</div></div>
+<div class="settingsCard1130"><div class="settingsSectionHead"><b>COPILOT</b></div><button class="btn ghost full1130" type="button" onclick="kopiera()">Kopiera all data för analys</button><div class="small" id="dMsg"></div></div><div class="settingsCard1130"><div class="settingsSectionHead"><b>OM APPEN</b></div><div class="masterbox master1130" id="masterInfo"></div><button class="btn ghost full1130" id="installPwaBtn" type="button" style="display:none" onclick="installPWA()">Installera appen</button><div class="small" id="pwaMsg"></div></div></div></div>
+<div class="modal" id="strengthM" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet"><div class="shd"><span class="hd">💪 Nytt styrkepass</span><button class="ib" onclick="$(&quot;strengthM&quot;).classList.remove(&quot;on&quot;)"><svg class="i s"><use href="#i-x"/></svg></button></div><label class="fl"><span>Datum</span><input type="date" id="strDate"></label><div class="small">Välj övningar. Du kan kombinera band, kroppsvikt, tid och vikt i samma pass.</div><div class="strengthPick" id="strPick" style="margin-top:9px"></div><div id="strWork"></div><button class="btn gr" onclick="saveStrength180()">Spara styrkepass</button><button class="btn ghost" onclick="openExerciseLibrary180()">⚙ Hantera övningar</button></div></div><div class="modal" id="exerciseM" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet"><div class="shd"><span class="hd">Mina övningar</span><button class="ib" onclick="$(&quot;exerciseM&quot;).classList.remove(&quot;on&quot;)"><svg class="i s"><use href="#i-x"/></svg></button></div><div id="exerciseList180"></div><div class="card"><div class="ct"><span class="t">+ Ny övning</span></div><label class="fl"><span>Namn</span><input id="exName180" placeholder="t.ex. Planka"></label><label class="fl"><span>Typ</span><select id="exType180"><option value="bodyweight">Kroppsvikt</option><option value="band">Band</option><option value="weight">Vikt</option><option value="time">Tid</option><option value="other">Annat</option></select></label><label class="fl"><span>Mät som</span><select id="exMetric180"><option value="reps">Reps</option><option value="seconds">Tid (sek)</option><option value="reps_weight">Reps + kg</option><option value="reps_band">Reps + bandmotstånd</option></select></label><label class="fl"><span>Standardset</span><input id="exSets180" type="number" value="3" min="1" max="10"></label><button class="btn gr" onclick="addExercise180()">Spara övning</button></div></div></div><div class="modal healthModal" id="healthM" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet"><div class="shd"><span class="hd">🍃 Hälsa idag</span><button class="ib" onclick="$(&quot;healthM&quot;).classList.remove(&quot;on&quot;)"><svg class="i s"><use href="#i-x"/></svg></button></div><div class="small" id="healthModalDate"></div><div class="healthTabs" id="healthTabs"><button data-h="overview" class="on" onclick="setHealthView('overview')">Översikt</button><button data-h="sleep" onclick="setHealthView('sleep')">Sömn</button><button data-h="recovery" onclick="setHealthView('recovery')">Återhämtning</button><button data-h="activity" onclick="setHealthView('activity')">Aktivitet</button><button data-h="history" onclick="setHealthView('history')">7 dagar</button></div><div id="health-overview" class="healthPane on"></div><div id="health-sleep" class="healthPane"></div><div id="health-recovery" class="healthPane"></div><div id="health-activity" class="healthPane"></div><div id="health-history" class="healthPane"></div></div></div>
+<div class="modal aiModal" id="aiM" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet"><div class="shd"><span class="hd">✨ Dagens AI-rapport</span><button class="ib" onclick="$('aiM').classList.remove('on')"><svg class="i s"><use href="#i-x"/></svg></button></div><div class="small">Välj period och innehåll. Rapporten byggs lokalt av din sparade data.</div><div class="aiPeriods" id="aiPeriods" style="margin-top:10px"><button class="on" data-p="today" onclick="setAIPeriod('today')">Idag</button><button data-p="7" onclick="setAIPeriod('7')">7 dagar</button><button data-p="week" onclick="setAIPeriod('week')">Denna vecka</button><button data-p="day" onclick="setAIPeriod('day')">Välj dag</button></div><div class="aiDayRow" id="aiDayRow"><button type="button" class="ib" onclick="shiftAIDay(-1)" aria-label="Föregående dag">‹</button><input type="date" id="aiDayInput" onchange="setAIDay(this.value)"><button type="button" class="ib" onclick="shiftAIDay(1)" aria-label="Nästa dag">›</button></div><div class="aiOpts"><label class="aiOpt"><input type="checkbox" id="aiFood" checked onchange="updateAIPreview()"><span><b>🍽️ Mat</b><small id="aiFoodInfo"></small></span></label><label class="aiOpt"><input type="checkbox" id="aiWeight" checked onchange="updateAIPreview()"><span><b>⚖️ Vikt</b><small id="aiWeightInfo"></small></span></label><label class="aiOpt"><input type="checkbox" id="aiPing" checked onchange="updateAIPreview()"><span><b>🏓 Pingis</b><small id="aiPingInfo"></small></span></label><label class="aiOpt"><input type="checkbox" id="aiBand" checked onchange="updateAIPreview()"><span><b >💪 Styrka</b><small id="aiBandInfo"></small></span></label><label class="aiOpt"><input type="checkbox" id="aiSport" checked onchange="updateAIPreview()"><span><b>🏅 Sport</b><small id="aiSportInfo"></small></span></label><label class="aiOpt"><input type="checkbox" id="aiReps" checked onchange="updateAIPreview()"><span><b>🔢 Armhävningar</b><small id="aiRepsInfo"></small></span></label><label class="aiOpt"><input type="checkbox" id="aiGarmin" checked onchange="updateAIPreview()"><span><b>🍃 Garmin återhämtning</b><small id="aiGarminInfo"></small></span></label><label class="aiOpt"><input type="checkbox" id="aiMeasure" checked onchange="updateAIPreview()"><span><b>📏 Mått</b><small id="aiMeasureInfo"></small></span></label></div><div class="aiPreview" id="aiPreview"></div><div class="aiActions" style="margin-top:10px"><button class="btn gr" onclick="copyAIReport()">📋 Kopiera för Copilot</button><button class="btn out" onclick="$('aiPreview').classList.toggle('hide')">Visa/dölj</button></div><div class="aiPrivacy">🔒 Sammanställningen sker lokalt. Du väljer själv om texten klistras in i Copilot.</div></div></div>
+<div class="modal" id="manualPingM" onclick="if(event.target==this)closeManualPing1150()"><div class="sheet"><div class="shd"><span class="hd">🏓 Manuellt pingispass</span><button class="ib" onclick="closeManualPing1150()"><svg class="i s"><use href="#i-x"/></svg></button></div><div id="manualPingMount1150"></div></div></div>
+<div class="modal" id="passDetailM" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet"><div class="shd"><span class="hd">Pingis – detaljer</span><button class="ib" onclick="$('passDetailM').classList.remove('on')"><svg class="i s"><use href="#i-x"/></svg></button></div><div id="passDetailBody"></div></div></div>
+<div class="modal" id="repM" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet">
+<div class="rhd"><button class="ib" onclick="repMove(1)"><svg class="i s"><use href="#i-l"/></svg></button><div><div class="hd" style="font-size:19px" id="rTitle"></div><div class="small" id="rSub"></div></div><button class="ib" id="rNext" onclick="repMove(-1)"><svg class="i s"><use href="#i-r"/></svg></button><button class="ib" onclick="$('repM').classList.remove('on')"><svg class="i s"><use href="#i-x"/></svg></button></div>
+<div class="rgrid" id="rGrid"></div><div style="font-size:14px;line-height:1.6" id="rSum"></div>
+<button class="btn ghost" type="button" onclick="say135(weekSpeech137(repOff),true)">▶ Läs upp veckan</button>
+</div></div>
+
+<div class="modal" id="scanM" onclick="if(event.target==this)closeScan()"><div class="sheet">
+<div class="shd"><span class="hd">Skanna streckkod</span><button class="ib" onclick="closeScan()"><svg class="i s"><use href="#i-x"/></svg></button></div>
+<div id="scanStep1">
+<label class="btn gr" for="scanImg" style="margin-top:0"><svg class="i s"><use href="#i-cam"/></svg> Fotografera streckkoden</label>
+<input type="file" id="scanImg" accept="image/*" capture="environment" style="display:none" onchange="scanPhoto(this)">
+<div class="small" style="text-align:center;margin:6px 0">Fungerar i alla webbläsare. Ta bilden nära, rakt framifrån och i bra ljus.</div>
+<div id="vidBox" ><video id="scanVid" playsinline muted></video><div class="aim"></div><div class="camHint">Håll koden 15–25 cm bort · använd zoom och bra ljus</div></div><div class="camTools" id="camTools"><button class="btn sm gr" id="torchBtn" onclick="toggleTorch()">🔦 Lampa</button><button class="btn sm out" id="restartCamBtn" onclick="restartCamera()">↻ Starta om kamera</button><div class="zoomWrap" id="zoomWrap"><label><span>Zoom</span><b id="zoomVal">1,0×</b></label><input type="range" id="camZoom" min="1" max="1" step="0.1" value="1" oninput="setCamZoom(this.value)"></div></div><button class="btn sm out" id="liveBtn" onclick="startLive()">Prova livekamera</button>
+<div class="small" id="scanMsg" style="margin:8px 0"></div>
+<div class="row" style="align-items:center"><input id="scanCode" inputmode="numeric" placeholder="eller skriv siffrorna"><button class="btn sm gr" style="flex:0 0 auto;width:auto;padding:12px 16px" onclick="lookup($('scanCode').value)">Sök</button></div>
+<details class="dd"><summary><span>Sparade produkter</span><span class="cnt" id="cntP">0</span></summary><div id="prodList"></div></details>
+</div>
+<div id="scanStep2" style="display:none"></div>
+</div></div>
+
+<div class="modal" id="askM" onclick="if(event.target==this)closeAsk()"><div class="sheet">
+<div class="shd"><span class="hd">Fråga Copilot</span><button class="ib" onclick="closeAsk()"><svg class="i s"><use href="#i-x"/></svg></button></div>
+<ol class="steps"><li>Tryck <b>Kopiera fråga</b>.</li><li>Öppna <b>Copilot</b>, bifoga en bild på maten (eller skriv vad du åt) och klistra in frågan.</li><li>Kopiera hela svaret och klistra in nedan. Appen hittar alla rader som börjar med <b>APP:</b>.</li></ol>
+<div class="askq" id="askQ"></div>
+<button class="btn gr sm" onclick="askCopy()">Kopiera fråga</button>
+<div class="small" id="askMsg" style="margin-top:6px"></div>
+<textarea id="askAns" rows="4" placeholder="Klistra in Copilots svar här"></textarea>
+<button class="btn" onclick="askFill()">Läs in rader</button>
+</div></div>
+
+<div class="modal" id="recM" onclick="if(event.target==this)closeRec()"><div class="sheet">
+<div class="shd"><span class="hd" id="recTitle">Nytt recept</span><button class="ib" onclick="closeRec()"><svg class="i s"><use href="#i-x"/></svg></button></div>
+<div class="fg" style="grid-template-columns:2fr 1fr"><label class="fl"><span>Namn på rätten</span><input id="rcN" placeholder="t.ex. Köttfärssås"></label>
+<label class="fl"><span>Portioner</span><input id="rcPort" type="number" inputmode="numeric" value="4" oninput="recCalc()"></label></div>
+<div class="ct" style="margin-top:12px"><span class="t">Ingredienser</span></div>
+<div class="small" style="margin-bottom:8px">Sök en ingrediens och välj mängd i gram. Värden anges <b>per 100 g</b>.</div><div class="rcSok134"><input id="rcSok134" placeholder="🔍 Sök ingrediens, t.ex. kycklingfilé" autocomplete="off" oninput="rcSearch134()"><div class="sug" id="rcRes134"></div></div>
+<div id="rcIng"></div>
+<button class="btn sm out" onclick="recAddIng();recCalc()">＋ Lägg till manuellt</button>
+<div class="rtot" id="rcTot"></div>
+<button class="btn" onclick="saveRec()">Spara recept</button><button class="btn ghost" onclick="saveRecAndUse134()">Spara och registrera portion</button>
+</div></div>
+<div class="modal" id="recUseM" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet">
+<div class="shd"><span class="hd" id="ruTitle"></span><button class="ib" onclick="$('recUseM').classList.remove('on')"><svg class="i s"><use href="#i-x"/></svg></button></div>
+<div class="pbox" id="ruInfo"></div>
+<label class="fl"><span>Antal portioner</span><input id="ruN" type="number" inputmode="decimal" step="0.25" value="1" oninput="ruCalc()" style="text-align:center;font-weight:800;font-size:22px"></label>
+<div class="chips" style="justify-content:center" id="ruChips"></div>
+<div class="res hd" id="ruRes"></div>
+<button class="btn" id="ruBtn" onclick="useRecAdd()">Lägg till</button>
+</div></div>
+
+<div class="upbar" id="upBar"><div class="row"><div style="flex:1"><b>Ny version av Hälsa finns</b><small id="upMsg">En uppdatering är redo.</small></div><button class="ib" onclick="dismissUpdate()">×</button></div><div class="row" style="margin-top:8px"><button class="btn sm ghost" onclick="backupFil()">Skapa backup</button><button class="btn sm gr" onclick="applyUpdate()">Uppdatera nu</button></div></div><input type="date" id="dPick" onchange="pickDone(this.value)" tabindex="-1" aria-hidden="true">
+<div class="modal" id="trainRegM1182"><div class="sheet trainRegSheet1182"><div class="ct"><span class="t">Registrera träning</span><button class="ib" onclick="closeTrainReg1182()">✕</button></div><div class="small" id="trainRegDate1182"></div><button class="trainRegChoice1182 ping" onclick="startTrainReg1182('ping')"><b>🏓 Registrera pingis</b><small>Öppna registrering för valt datum</small></button><button class="trainRegChoice1182 band" onclick="startTrainReg1182('band')"><b>💪 Registrera styrka</b><small>Öppna registrering för valt datum</small></button><button class="trainRegChoice1182 sport" onclick="startTrainReg1182('sport')"><b>🏅 Registrera sport</b><small>Promenad, löpning, cykling eller padel</small></button><button class="btn" onclick="chooseTrainDate1182()">📅 Välj ett annat datum</button><button class="btn ghost" onclick="closeTrainReg1182()">Avbryt</button></div></div><div class="sum130" id="sum130" onclick="hideSum130()"></div><div class="ptr130" id="ptr130"><span>↻</span></div><div class="modal" id="monthM131" onclick="if(event.target==this)this.classList.remove('on')"><div class="sheet"><div class="rhd"><button class="ib" onclick="moveMonth131(-1)"><svg class="i s"><use href="#i-l"/></svg></button><div><div class="hd" style="font-size:19px;text-transform:capitalize" id="mTitle131"></div><div class="small" id="mSub131"></div></div><button class="ib" id="mNext131" onclick="moveMonth131(1)"><svg class="i s"><use href="#i-r"/></svg></button><button class="ib" onclick="$('monthM131').classList.remove('on')"><svg class="i s"><use href="#i-x"/></svg></button></div><div id="mBody131"></div><button class="btn ghost" type="button" onclick="say135(monthSpeech137(M131.y,M131.m),true)">▶ Läs upp månaden</button><button class="btn gr" type="button" onclick="copyMonth131()">📋 Kopiera månadsrapport</button></div></div>
+<div class="modal" id="prevM132" onclick="if(event.target==this)closePrev132()"><div class="sheet"><div class="shd"><span class="hd" id="prevT132"></span><button class="ib" onclick="closePrev132()"><svg class="i s"><use href="#i-x"/></svg></button></div><div class="small" id="prevS132"></div><div class="seg meal" id="prevSeg132" style="margin:10px 0 4px"></div><div id="prevList132"></div><div class="prevTot132" id="prevTot132"></div><button class="btn gr" id="prevBtn132" onclick="addPrev132()"></button><div class="small" id="prevNote132" style="text-align:center;margin-top:8px"></div></div></div>
+<div class="modal" id="amtM132" onclick="if(event.target==this)closeAmt132()"><div class="sheet"><div class="shd"><span class="hd">Ändra mängd</span><button class="ib" onclick="closeAmt132()"><svg class="i s"><use href="#i-x"/></svg></button></div><div class="amtName132" id="amtName132"></div><div class="small" id="amtSub132"></div><div class="stp amtStp132"><button type="button" onclick="stepAmt132(-1)">−</button><input type="number" inputmode="decimal" id="amtIn132" oninput="amtInput132()"><span id="amtU132"></span><button type="button" onclick="stepAmt132(1)">+</button></div><div class="small" id="amtStepTxt132" style="text-align:center"></div><div class="chips" id="amtChips132" style="justify-content:center"></div><div class="small" id="amtCmp132" style="text-align:center;margin-top:6px"></div><div class="amtRes132"><span id="amtK132"></span><span id="amtP132"></span></div><div class="small" style="text-align:center">Näringsvärden räknas om med mängden. Ändrar bara den här registreringen.</div><div class="row" style="margin-top:4px"><button class="btn ghost" onclick="closeAmt132()">Avbryt</button><button class="btn gr" onclick="saveAmt132()">Spara ändring</button></div></div></div>
+<div class="modal" id="fpM133" onclick="if(event.target==this)closeFp133()"><div class="sheet"><div class="shd"><span class="hd">Välj mängd</span><button class="ib" onclick="closeFp133()"><svg class="i s"><use href="#i-x"/></svg></button></div><div class="fpHead133"><span class="fpImg133" id="fpImg133"></span><div><div class="fpName133" id="fpName133"></div><div class="fpSrc133" id="fpSrc133"></div></div></div><div class="fpPer133" id="fpPer133"></div><div id="fpBody133"><div class="stp amtStp132"><button type="button" onclick="fpStep133(-1)">−</button><input type="number" inputmode="decimal" id="fpIn133" oninput="fpInput133()"><span id="fpU133">g</span><button type="button" onclick="fpStep133(1)">+</button></div><div class="chips" id="fpChips133" style="justify-content:center"></div><div class="small" id="fpFor133" style="text-align:center;margin-top:8px"></div><div class="amtRes132"><span id="fpK133"></span><span id="fpP133"></span></div><div class="seg meal" id="fpSeg133" style="margin:8px 0"></div><button class="btn gr" id="fpAdd133" onclick="fpAdd133()"></button><button class="btn ghost" id="fpFav133" onclick="fpFav133()"></button><div class="small" style="text-align:center;margin-top:8px">Granska näringsvärden innan du sparar.</div></div></div></div>
+<div class="modal" id="voiceM135" onclick="if(event.target==this)closeVoice135()"><div class="sheet voice135"><div class="shd"><span class="hd">Assistent</span><button class="ib" onclick="closeVoice135()"><svg class="i s"><use href="#i-x"/></svg></button></div>
+<div class="orb135" id="orb135" onclick="toggleListen135()" role="button" aria-label="Tryck för att prata"><span class="core137 cLg" id="coreBig137"></span></div>
+<div class="vstat135" id="vStat135">Tryck på cirkeln och prata</div>
+<div class="vheard135" id="vHeard135"></div><button class="btn ghost sm stopL137" id="stopL137" type="button" onclick="stopListen135()" style="display:none">Sluta lyssna</button>
+<div id="vProp135"></div>
+<div class="vchips135" id="vChips135"></div>
+<div class="row" style="margin-top:8px"><input id="vText135" placeholder="…eller skriv ett kommando" onkeydown="if(event.key=='Enter')runText135()"><button class="btn sm gr" style="flex:0 0 auto;width:auto;padding:12px 14px" onclick="runText135()">Kör</button></div>
+<div class="small" style="text-align:center;margin-top:8px">Lyssnar bara när du aktiverar mikrofonen. Ingen medicinsk rådgivning.</div></div></div>
+<div class="modal aiModal" id="rep139M" onclick="if(event.target==this)closeRep139()"><div class="sheet"><div class="shd"><span class="hd">✨ Rapport till Copilot</span><button class="ib" onclick="closeRep139()"><svg class="i s"><use href="#i-x"/></svg></button></div>
+<div class="small" id="rep139St"></div>
+<button type="button" class="btn ghost" onclick="closeRep139();go('tran');openTrainingType('band');str141.show('strengthCopilot')">💪 Copilot Styrka</button><div class="r139Types" id="r139Types"></div><button type="button" class="btn ghost" style="margin:8px 0" onclick="cp162.open()">📊 Fler fördjupade rapporter</button>
+<div id="r139Opts"></div>
+<div class="small" style="margin:10px 2px 4px;font-weight:800">Ta med</div><div class="r139Parts" id="r139Parts"></div>
+<div class="seg" id="r139Depth" style="margin-top:10px"><button data-d="short" onclick="setRep139('depth','short')">Kort</button><button data-d="full" onclick="setRep139('depth','full')">Full med rådata</button></div>
+<div class="small" id="r139Meta" style="margin-top:8px;text-align:center"></div>
+<div class="aiPreview" id="r139Prev"></div>
+<div class="aiActions" style="margin-top:10px"><button class="btn gr" type="button" onclick="copyRep139()">📋 Kopiera för Copilot</button></div>
+<button class="btn ghost" type="button" onclick="oldRep139()">Enkel dagsrapport</button>
+<div class="aiPrivacy">🔒 Appen räknar fram analysen. Copilot får bara texten du själv klistrar in.</div></div></div>
+<div class="modal" id="cpExtra162" onclick="if(event.target===this)cp162.close()"><div class="sheet" style="max-height:90vh;overflow:auto"><div class="shd"><span class="hd">📋 Copilot · Fördjupade rapporter</span><button class="ib" onclick="cp162.close()">×</button></div><p class="small">Beräknas lokalt. Inga uppgifter skickas automatiskt. Välj rapport och kopiera själv till Copilot.</p><label class="fl">Rapporttyp<select id="cpType162" onchange="cp162.render()"><option value="muscle">💪 Muskelgrupper och styrka</option><option value="weight">⚖️ Vikt och kost</option><option value="ping">🏓 Pingis och belastning</option></select></label><label class="fl">Period<select id="cpDays162" onchange="cp162.render()"><option value="7">7 dagar</option><option value="30" selected>30 dagar</option><option value="90">90 dagar</option></select></label><div class="card" style="margin:12px 0"><b>Datakontroll</b><div id="cpCheck162" class="small" style="margin-top:7px"></div></div><label class="fl">Förhandsgranska<textarea id="cpText162" rows="11" readonly style="width:100%;white-space:pre-wrap"></textarea></label><button type="button" class="btn gr" onclick="cp162.copy()">📋 Kopiera till Copilot</button><p class="small">Copilot får bara den text du väljer att klistra in. Saknade mätvärden ska inte uppskattas.</p></div></div><div class="toast" id="toast"><span id="toastTxt"></span><button id="toastBtn" onclick="doUndo()" style="display:none">ÅNGRA</button></div>
+
+<script src="./js/01-app.js?v=1.68.0"></script>
+<script src="./js/02-app-tillagg.js?v=1.68.0"></script><script src="./js/03-styrka-copilot.js?v=1.68.0"></script>
+<script src="./js/04-bibliotek.js?v=1.68.0"></script>
+
+<script src="./js/05-datumval.js?v=1.68.0"></script>
+
+<script src="./js/06-flode.js?v=1.68.0"></script>
+<script src="./js/07-copilot-rapport.js?v=1.68.0"></script><script src="./js/08-garmin.js?v=1.68.0"></script>
+<div id="err165" role="alert" aria-live="assertive"></div>
+<script src="./js/09-puls-farskhet.js?v=1.68.0"></script>
+<div id="ui166" role="dialog" aria-modal="true" aria-labelledby="ui166t"><div class="bg"></div><div class="sh"><div class="grab"></div><div id="ui166b"></div></div></div>
+<script src="./js/10-rutor-angra.js?v=1.68.0"></script>
+
+<script src="./js/11-meny-kalender.js?v=1.68.0"></script>
+</body>
+</html>
